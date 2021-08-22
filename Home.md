@@ -1,1 +1,1 @@
-Welcome to the My_Pos_System wiki!
+1. 사용방법
